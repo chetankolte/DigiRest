@@ -1,0 +1,44 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:DigiRest}",
+            "name": "Debug DigiRest",
+            "target": "DigiRest",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug DigiRest"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:DigiRest}",
+            "name": "Release DigiRest",
+            "target": "DigiRest",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release DigiRest"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:DigiRest}",
+            "name": "Debug DigiRest",
+            "target": "DigiRest",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug DigiRest"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:DigiRest}",
+            "name": "Release DigiRest",
+            "target": "DigiRest",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release DigiRest"
+        }
+    ]
+}
